@@ -2,7 +2,7 @@
 
  * **経路探索**
 
- 「駅すぱあとが」が提供する無料乗り換え案内サイト「[Roote](http://roote.ekispert.net/)」を使い、探索結果を表示するためのURLを生成します。 
+ 「駅すぱあと」が提供する無料乗り換え案内サイト「[駅すぱあと for web](http://roote.ekispert.net/)」を使い、探索結果を表示するためのURLを生成します。 
 
  ''インクルード''
 
@@ -47,18 +47,18 @@
 		  }
 		}
 		/*
-		 * Rooteの結果を表示
+		 * 駅すぱあと for webの結果を表示
 		 */
-		function openRoote(){
-		  window.open(resultApp.getResourceURI(), 'Roote', 'width=1000, height=600, menubar=no, toolbar=no, scrollbars=yes');
+		function openWeb(){
+		  window.open(resultApp.getResourceURI(), '駅すぱあと for web', 'width=1000, height=600, menubar=no, toolbar=no, scrollbars=yes');
 		}
 		// -->
 		    </script>
 		  </head>
 		  <body onLoad="Javascript:init();">
 		    <div id="result" style="display: none;">
-		      <a href="javascript:openRoote()">
-		        Rooteの探索結果を表示する
+		      <a href="javascript:openWeb()">
+		        駅すぱあと for webの探索結果を表示する
 		      </a>
 		    </div>
 		  </body>
